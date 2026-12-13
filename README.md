@@ -1,44 +1,58 @@
 # Shay Acoca
 
-**Full Stack Developer** · Jerusalem, Israel · HackerU Full Stack graduate
+**Full Stack Developer** · Jerusalem, Israel
 
-I build complete web applications, from the interface to the database: React and TypeScript on the front, Node.js/Express and Django REST APIs on the back, MongoDB and PostgreSQL underneath. Every project below is online, tested, and documented in English, French and Hebrew. Before development I worked in digital marketing and UX/UI design, so I pay attention to what the user actually sees.
-
-**Portfolio:** [shay-acoca.onrender.com](https://shay-acoca.onrender.com) · **LinkedIn:** [shay-acoca](https://www.linkedin.com/in/shay-acoca-046311302/) · **Email:** shayacoca20@gmail.com
-
-## Projects
-
-| Project | What it does | Stack | Live |
-|---|---|---|---|
-| [Flavors of Israel](https://github.com/shay-acoca/restaurant_app) | Guide to 103 real restaurants and 35 cafés in 9 Israeli cities, built from OpenStreetMap data: map, filters kept in the URL, evening planner. Started as my HackerU restaurant project. | React, Node.js, Express, MongoDB, Leaflet | [demo](https://flavors-of-israel.onrender.com) |
-| [FitWell](https://github.com/shay-acoca/App-Fitwell) | Fitness and nutrition app: workout log, recipes with macros, personal plan, JWT REST API documented with Swagger. | Python, Django, Django REST Framework, PostgreSQL | [demo](https://app-fitwell.onrender.com) |
-| [FuturistCards](https://github.com/shay-acoca/FuturistCards) | Digital business cards: design a card in a live 3D studio, publish it, share it by link, QR code or vCard. My HackerU final project, rebuilt. | React, Zustand, Node.js, Express, MongoDB | [demo](https://futuristcards-web.onrender.com) |
-| [VOLTROUTE AI](https://github.com/shay-acoca/VOLROUTE) | EV charging app for Israel: chargers ranked by range, speed and price, route planner with charging stops. | React, TypeScript (strict), three.js, MapLibre | [demo](https://voltroute-ai-qnvj.onrender.com) |
-| [OpticGlass](https://github.com/shay-acoca/OpticGlass) | Eyewear shop demo: catalogue, cart, orders with server-side prices and stock, admin dashboard. | React, Node.js, Express, MongoDB | [demo](https://opticglass-web.onrender.com) |
-| [Portfolio](https://github.com/shay-acoca/Portfolio---pro) | This portfolio: case studies, CV and cover letters in EN/HE/FR, static export. | Next.js, TypeScript, Tailwind CSS | [site](https://shay-acoca.onrender.com) |
-
-## Skills
-
-- **Programming languages:** JavaScript (ES6+), TypeScript, Python, SQL, HTML5, CSS3
-- **Frontend:** React, Next.js, Tailwind CSS, Zustand, responsive and right-to-left (Hebrew) layouts, accessibility
-- **Backend:** Node.js, Express, Django, Django REST Framework, REST APIs, JWT authentication, input validation (Joi, serializers)
-- **Databases:** PostgreSQL, MongoDB / Mongoose, data modelling, relations, indexes, migrations
-- **Software engineering and architecture:** layered APIs (routes → controllers → models), business logic in pure, testable functions, feature-based front-end structure
-- **Testing and CI:** Jest, Vitest, Playwright, Django tests, GitHub Actions, CodeQL, Git with branches and pull requests
-- **Security:** hashed passwords, rate limiting, login lockout, server-side authorization, operator-injection and open-redirect fixes
-- **UI/UX design:** user flows, visual hierarchy, design tokens and reusable components, Figma
-
-## Engineering practice in these projects
-
-- **Object-oriented code:** Django models and class-based views that extend framework classes (FitWell)
-- **Pure functions and tests:** filtering and ranking logic kept out of the UI and covered by unit tests (VOLTROUTE, Flavors of Israel)
-- **Data structures:** arrays, maps and sets for search, de-duplication and ranking
-- **HTTP and REST:** status codes, pagination, validation errors, API documentation
+I build complete web applications, from the interface to the database. I trained in Full Stack development at HackerU, then kept building: six projects, each one online, tested and documented. I also studied UX/UI design and digital marketing, so I care about what the user actually sees.
 
 ## Education
 
-- **HackerU** — Full Stack Web Development (JavaScript, React, Node.js, Express, MongoDB, Python, Django)
+- **HackerU** · Full Stack Web Development
 - UX/UI design and digital marketing training
-- Military service: Givati Brigade (2019–2022)
+- Military service · Givati Brigade (2019–2022)
 
-Languages: French, Hebrew, English · Open to junior Full Stack, Frontend and Backend roles in Israel.
+## Skills
+
+- **Core:** HTML, CSS, JavaScript (ES6+), TypeScript, Python, SQL
+- **Frontend:** React, Next.js, Tailwind CSS, Zustand, responsive and right-to-left (Hebrew) layouts
+- **Backend:** Node.js, Express, Django, Django REST Framework, REST APIs, JWT authentication
+- **Databases:** MongoDB (Mongoose), PostgreSQL
+- **Testing:** Jest, Vitest, Playwright, Django tests, GitHub Actions
+- **UI/UX:** user flows, reusable components, Figma
+
+Studied at HackerU: JavaScript, React, Node.js, Express, MongoDB, Python, Django.
+Also used in my projects: TypeScript, Next.js, PostgreSQL, Tailwind CSS, three.js, MapLibre, Leaflet.
+
+## Selected projects
+
+**[FitWell](https://github.com/shay-acoca/App-Fitwell)** · Python, Django REST Framework, PostgreSQL
+Fitness and nutrition app with a JWT REST API documented in Swagger. 91 automated tests. [Demo](https://app-fitwell.onrender.com)
+
+**[Flavors of Israel](https://github.com/shay-acoca/restaurant_app)** · React, Node.js, Express, MongoDB, Leaflet
+Guide to 103 real restaurants in 9 cities, with a map, filters and an evening planner. Tested with Jest, Vitest and Playwright. Started as my HackerU project. [Demo](https://flavors-of-israel.onrender.com)
+
+**[VOLTROUTE AI](https://github.com/shay-acoca/VOLROUTE)** · React, TypeScript (strict), three.js, MapLibre
+EV charging app for Israel: chargers ranked by range, speed and price, and a route planner with charging stops. [Demo](https://voltroute-ai-qnvj.onrender.com)
+
+**[FuturistCards](https://github.com/shay-acoca/FuturistCards)** · React, Zustand, Node.js, Express, MongoDB
+Digital business cards designed in a live 3D studio and shared by link, QR code or vCard. My HackerU final project, rebuilt. [Demo](https://futuristcards-web.onrender.com)
+
+**[OpticGlass](https://github.com/shay-acoca/OpticGlass)** · React, Node.js, Express, MongoDB
+Eyewear shop: catalogue, cart, orders with server-side prices and stock, admin dashboard. [Demo](https://opticglass-web.onrender.com)
+
+**[Portfolio](https://github.com/shay-acoca/Portfolio---pro)** · Next.js, TypeScript, Tailwind CSS
+Case studies, CV and cover letter in English, Hebrew and French. [Site](https://shay-acoca.onrender.com)
+
+## How I work
+
+- Business logic in small, testable functions, kept out of the UI
+- Layered APIs: routes, controllers, models, validation
+- Branches, pull requests and CI on every project
+- Security basics: hashed passwords, rate limiting, server-side authorization
+
+Tools: VS Code, Git and GitHub, Postman, Swagger, Chrome DevTools, Figma, AI coding assistants.
+
+## Contact
+
+[Portfolio](https://shay-acoca.onrender.com) · [LinkedIn](https://www.linkedin.com/in/shay-acoca-046311302/)
+
+Open to junior Full Stack, Frontend and Backend roles in Israel (Jerusalem, Herzliya, hybrid or remote). Languages: French, Hebrew, English.
