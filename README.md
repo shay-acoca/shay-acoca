@@ -17,25 +17,27 @@ I build complete web applications, from the interface to the database: React and
 | [OpticGlass](https://github.com/shay-acoca/OpticGlass) | Eyewear shop demo: catalogue, cart, orders with server-side prices and stock, admin dashboard. | React, Node.js, Express, MongoDB | [demo](https://opticglass-web.onrender.com) |
 | [Portfolio](https://github.com/shay-acoca/Portfolio---pro) | This portfolio: case studies, CV and cover letters in EN/HE/FR, static export. | Next.js, TypeScript, Tailwind CSS | [site](https://shay-acoca.onrender.com) |
 
-## What I work with
+## Skills
 
-- **Frontend:** React, TypeScript, JavaScript (ES6+), Next.js, HTML5, CSS3, Tailwind CSS, Zustand, responsive and right-to-left (Hebrew) layouts, accessibility
-- **Backend:** Node.js, Express, Python, Django, Django REST Framework, REST APIs, JWT authentication, input validation (Joi, serializers)
-- **Databases:** MongoDB / Mongoose, PostgreSQL, data modelling and relations
-- **UI/UX:** user flows, visual hierarchy, design tokens and reusable components, Figma
-- **Quality:** Jest, Vitest, Playwright, GitHub Actions (CI), CodeQL, Git with branches and pull requests
+- **Programming languages:** JavaScript (ES6+), TypeScript, Python, SQL, HTML5, CSS3
+- **Frontend:** React, Next.js, Tailwind CSS, Zustand, responsive and right-to-left (Hebrew) layouts, accessibility
+- **Backend:** Node.js, Express, Django, Django REST Framework, REST APIs, JWT authentication, input validation (Joi, serializers)
+- **Databases:** PostgreSQL, MongoDB / Mongoose, data modelling, relations, indexes, migrations
+- **Software engineering and architecture:** layered APIs (routes → controllers → models), business logic in pure, testable functions, feature-based front-end structure
+- **Testing and CI:** Jest, Vitest, Playwright, Django tests, GitHub Actions, CodeQL, Git with branches and pull requests
+- **Security:** hashed passwords, rate limiting, login lockout, server-side authorization, operator-injection and open-redirect fixes
+- **UI/UX design:** user flows, visual hierarchy, design tokens and reusable components, Figma
 
-## Fundamentals I practise in these projects
+## Engineering practice in these projects
 
 - **Object-oriented code:** Django models and class-based views that extend framework classes (FitWell)
 - **Pure functions and tests:** filtering and ranking logic kept out of the UI and covered by unit tests (VOLTROUTE, Flavors of Israel)
 - **Data structures:** arrays, maps and sets for search, de-duplication and ranking
-- **Security basics:** hashed passwords, rate limiting, login lockout, server-side authorization checks
 - **HTTP and REST:** status codes, pagination, validation errors, API documentation
 
 ## Education
 
-- **HackerU** — Full Stack Web Development
+- **HackerU** — Full Stack Web Development (JavaScript, React, Node.js, Express, MongoDB, Python, Django)
 - UX/UI design and digital marketing training
 - Military service: Givati Brigade (2019–2022)
 
